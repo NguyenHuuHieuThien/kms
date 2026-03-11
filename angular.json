@@ -59,7 +59,8 @@
               "buildTarget": "knowledge-managerment-system:build:production"
             },
             "development": {
-              "buildTarget": "knowledge-managerment-system:build:development"
+              "buildTarget": "knowledge-managerment-system:build:development",
+              "proxyConfig": "proxy.conf.json"
             }
           },
           "defaultConfiguration": "development"
